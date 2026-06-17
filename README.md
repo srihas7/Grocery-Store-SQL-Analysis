@@ -1,4 +1,4 @@
-Grocery Store Data Analysis using SQL
+#Grocery Store Data Analysis using SQL
 
 Introduction
 
